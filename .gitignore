@@ -1,0 +1,12 @@
+# build / deps
+website/node_modules/
+website/dist/
+website/vite.config.js.timestamp-*.mjs
+
+# R session junk
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+
+# OS
+.DS_Store

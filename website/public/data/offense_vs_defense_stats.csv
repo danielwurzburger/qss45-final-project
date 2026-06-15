@@ -1,0 +1,13 @@
+stat,value
+n_contracts,194
+war_coef_M,4.582741343150893
+offense_premium_M,2.327704006532403
+offense_premium_p,1.1127910589621963e-4
+prop_overpaid_offense,0.5308641975308642
+prop_overpaid_defense,0.37168141592920356
+overpaid_prop_p,0.03968575266692742
+overpaid_OR,1.9129072681704098
+overpaid_OR_p,0.028294353849103823
+share_offensive_2plus_war,0.6551724137931034
+share_offensive_overall,0.4175257731958763
+top_heavy_fisher_p,0.007287897304605138

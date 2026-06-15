@@ -1,0 +1,9 @@
+stat,value
+n_contracts,285
+going_rate_star_M,7.162499675925128
+going_rate_nonstar_M,4.5177058838661655
+median_star_M,5.9975141133190775
+median_nonstar_M,2.7161909660643664
+star_vs_nonstar_p,7.918279465978551e-10
+war_sq_coef,0.08102888590137647
+war_sq_p,0.48116052567189604

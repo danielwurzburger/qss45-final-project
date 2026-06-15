@@ -1,0 +1,14 @@
+stat,value
+n_contracts,218
+n_RP,153
+n_SP,65
+rp_max_war,0.9892062280208752
+sp_minus_rp_M_at_equal_war,-1.565458580633535
+sp_vs_rp_p,3.865840780236596e-4
+going_rate_RP_1yr,14752942.934693627
+going_rate_SP_1yr,6034843.910798938
+going_rate_RP_all,20143063.780959446
+going_rate_SP_all,9495134.657828765
+prop_overpaid_RP,0.3660130718954248
+prop_overpaid_SP,0.2923076923076923
+overpaid_prop_p,0.3723412582528359
